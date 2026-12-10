@@ -139,7 +139,7 @@ def _vp(name):
     return p
 
 DEFAULT_VIDEO_PATHS = [
-    _vp("VID_20261025_182940_160.mp4"),
+    _vp("VID_20261205_123638_397.mp4"),
     _vp("video6296365027360253418.mp4"),
     _vp("video6296365027360253419.mp4"),
     _vp("video6296365027360253420.mp4"),
