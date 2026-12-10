@@ -93,7 +93,7 @@ SUPER_ADMIN_NAME = "@GOD_AYUSH"
 SUPER_ADMIN_LINK = "https://t.me/GOD_AYUSH"
 SUPER_ADMINS = [8005637428, 7758917200]  # Both old + new owners kept
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9161478208:AAE8SOfCQxXj7bwOdg8nknkSZgy7IY3GUro")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9161478208:AAEsQTNLX4p-gE_Gz-CwjjMe3Fmon9DVgZU")
 DATABASE_URL = os.environ.get("DATABASE_URL", "").strip()
 if DATABASE_URL.startswith("postgres://"):
     DATABASE_URL = "postgresql://" + DATABASE_URL[len("postgres://"):]
